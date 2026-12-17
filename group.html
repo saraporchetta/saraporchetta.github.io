@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -225,7 +224,8 @@
 
     /* MEMBER TEXT */
 
-    .member-info h2 {
+    .member-info h2,
+    .member-info h3 {
       margin: 0 0 7px;
 
       color: #12324a;
@@ -258,6 +258,68 @@
 
     .member-info p:last-child {
       margin-bottom: 0;
+    }
+
+    /* FORMER GROUP MEMBERS */
+
+    .former-members {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 1px solid #e8eef1;
+    }
+
+    .section-title {
+      margin: 0 0 24px;
+
+      color: #12324a;
+
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    .former-members .member {
+      grid-template-columns: 90px minmax(0, 1fr);
+      gap: 20px;
+      align-items: center;
+
+      padding: 18px 0;
+    }
+
+    .former-members .member:first-of-type {
+      padding-top: 0;
+    }
+
+    .former-members .member:last-child {
+      padding-bottom: 0;
+    }
+
+    .former-members .member-photo {
+      width: 90px;
+      height: 90px;
+      border-radius: 8px;
+    }
+
+    .former-members .member-info h3 {
+      margin-bottom: 4px;
+
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .former-members .role {
+      margin-bottom: 6px;
+
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .former-members .member-info p {
+      margin-bottom: 0;
+
+      font-size: 15px;
+      line-height: 1.6;
+      text-align: left;
     }
 
     /* MOBILE */
@@ -355,6 +417,31 @@
 
       .member-info p {
         text-align: left;
+      }
+
+      /* Compact former members on mobile */
+
+      .former-members .member {
+        grid-template-columns: 75px minmax(0, 1fr);
+        gap: 16px;
+        align-items: start;
+      }
+
+      .former-members .member-photo {
+        width: 75px;
+        height: 75px;
+      }
+
+      .former-members .member-info h3 {
+        font-size: 17px;
+      }
+
+      .former-members .member-info p {
+        font-size: 14px;
+      }
+
+      .section-title {
+        font-size: 20px;
       }
     }
 
@@ -553,6 +640,19 @@
 
       </article>
 
+    </section>
+
+    <!-- FORMER GROUP MEMBERS -->
+
+    <section
+      class="former-members"
+      aria-labelledby="former-members-title"
+    >
+
+      <h2 class="section-title" id="former-members-title">
+        Former Group Members
+      </h2>
+
       <!-- MENNO VEERMAN -->
 
       <article class="member">
@@ -565,27 +665,15 @@
 
         <div class="member-info">
 
-          <h2>Menno Veerman</h2>
+          <h3>Menno Veerman</h3>
 
           <div class="role">
-            Postdoctoral Researcher
+            Former Postdoctoral Researcher
           </div>
 
           <p>
-            Menno is a postdoctoral researcher working on the
-            interaction between wind farms and precipitation.
-            Large wind farms may affect precipitation patterns
-            in their vicinity due to upstream convergence and
-            downstream divergence. However, observational and
-            modelling evidence for this mechanism is still
-            very limited.
-          </p>
-
-          <p>
-            His research aims to better understand where, when,
-            and why offshore wind farms influence precipitation
-            by combining observational precipitation products
-            with high-resolution simulations.
+            First position after leaving the group:
+            Veni Fellow at Wageningen University.
           </p>
 
         </div>
